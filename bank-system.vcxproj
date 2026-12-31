@@ -128,7 +128,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="bank-system.cpp" />
+    <ClCompile Include="Bank-System.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="clAccessDeniedScreen.h" />
@@ -148,7 +148,7 @@
     <ClInclude Include="clDeleteUserScreen.h" />
     <ClInclude Include="clDepositScreen.h" />
     <ClInclude Include="clFile.h" />
-    <ClInclude Include="clFindClinetScreen.h" />
+    <ClInclude Include="clFindClientScreen.h" />
     <ClInclude Include="clFindCurrencyScreen.h" />
     <ClInclude Include="clFindUserScreen.h" />
     <ClInclude Include="clInputValidation.h" />

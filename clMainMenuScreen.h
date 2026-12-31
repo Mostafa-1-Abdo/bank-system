@@ -6,7 +6,7 @@
 #include "clAddNewClientScreen.h"
 #include "clDeleteClientScreen.h"
 #include "clUpdateClientScreen.h"
-#include "clFindClinetScreen.h"
+#include "clFindClientScreen.h"
 #include "clTransactionsMenuScreen.h"
 #include "clUsersManagementMenuScreen.h"
 #include "clLogoutScreen.h"

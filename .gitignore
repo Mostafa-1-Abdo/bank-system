@@ -1,9 +1,9 @@
-# Visual Studio Cache & Options
+# Visual Studio cache and user settings
 .vs/
 *.user
-*.vcxproj.user
+*.suo
 
-# Build Output (C++)
+# Build output
 x64/
 Debug/
 Release/
@@ -12,10 +12,9 @@ Release/
 *.ilk
 *.obj
 
-# Dynamic Data Files (Ignored to keep repository clean)
+# Local application data and runtime artifacts
 *.txt
 0
 
-# Exceptions (Files to keep in version control)
-!README.md
+# Bundled currency data
 !Currencies.txt
